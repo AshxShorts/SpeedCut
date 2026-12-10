@@ -1,0 +1,72 @@
+SpeedCut Freeware License
+Version 1.0 — December 2026
+
+Copyright (c) 2026 AshX. All rights reserved.
+
+"SpeedCut" means the SpeedCut desktop application, its program files, its
+user interface, its logo and icons, and the documents that come with it.
+
+1. Permission to use
+   You may install and use SpeedCut free of charge, for personal or
+   commercial work (for example, editing videos you publish), on any number
+   of computers.
+
+2. Permission to share
+   You may give copies of SpeedCut to other people, free of charge, as long
+   as you share the complete, unmodified package, including this license
+   and the other files in the "legal" folder, and you keep the credit to
+   AshX.
+
+3. What you may not do
+   a. Sell SpeedCut, rent it, or put it behind a paywall, subscription,
+      or "download unlock", alone or bundled with other things.
+   b. Change, remove, or hide the credits to AshX, the Support link, or
+      this license.
+   c. Share modified copies, or present SpeedCut (or a copy of it) as your
+      own work or under another name.
+   d. Bundle SpeedCut with malware, adware, or any software that is
+      installed without the user's clear agreement.
+   e. Use the SpeedCut name or logo to suggest that AshX endorses you or
+      your product.
+
+4. Your downloads are your responsibility
+   SpeedCut is a tool. It runs yt-dlp and FFmpeg on your computer to save
+   and cut media that you choose. You alone decide what to download and
+   what to do with it. You must have the right to download, keep, edit and
+   publish that content, and you must follow the terms of the website it
+   comes from and the copyright law of your country. See DISCLAIMER.txt.
+
+5. Third-party software
+   SpeedCut is built on Electron and Chromium, and uses yt-dlp and FFmpeg,
+   which are separate programs under their own licenses. This license does
+   not change those licenses. See THIRD-PARTY-NOTICES.txt.
+
+6. Donations
+   Support through Buy Me a Coffee (buymeacoffee.com/ashxshorts) is fully
+   optional. It is a gift, not a purchase: it does not buy a license,
+   features, support, or any other right, and SpeedCut works the same for
+   everyone. Refunds are handled by Buy Me a Coffee under its own terms.
+
+7. No warranty
+   SPEEDCUT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. Websites change
+   how they work, so downloads may stop working at any time.
+
+8. Limitation of liability
+   TO THE FULLEST EXTENT ALLOWED BY LAW, IN NO EVENT SHALL AshX BE LIABLE
+   FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+   CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH
+   SPEEDCUT OR ITS USE, INCLUDING LOST DATA, LOST FILES, ACCOUNT ACTIONS BY
+   THIRD-PARTY WEBSITES, OR CLAIMS ABOUT CONTENT YOU DOWNLOADED.
+
+9. Ending this license
+   This license ends automatically if you break it. When it ends, you must
+   stop using and sharing SpeedCut.
+
+10. Everything else
+   If any part of this license cannot be enforced, the rest still applies.
+   AshX may publish new versions of this license; each copy of SpeedCut is
+   covered by the license that came with it.
+
+By installing or using SpeedCut you agree to this license.
